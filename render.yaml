@@ -28,6 +28,19 @@ services:
         sync: false
       - key: WHATSAPP_API_VERSION
         value: v23.0
+      # Private proof storage (accessibility-priority token uploads).
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      # Leave empty until Meta approves a utility template; empty disables
+      # sending token copies and the API degrades to "unavailable".
+      - key: WHATSAPP_COPY_TEMPLATE
+        sync: false
+      - key: WHATSAPP_COPY_LANGUAGE
+        sync: false
 
   - type: web
     name: ai-qms-whatsapp-bot
