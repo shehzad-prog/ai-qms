@@ -16,6 +16,8 @@ ENV NEXT_PUBLIC_WHATSAPP_NUMBER=$NEXT_PUBLIC_WHATSAPP_NUMBER \
     NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL \
     NEXT_PUBLIC_WS_URL=$NEXT_PUBLIC_WS_URL
 ENV NEXT_TELEMETRY_DISABLED=1
+# Required for the standalone server output copied into the runtime stage.
+ENV NEXT_OUTPUT=standalone
 RUN npm run build
 
 # Stage 3: production runtime
